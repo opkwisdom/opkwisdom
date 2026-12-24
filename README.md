@@ -27,7 +27,7 @@ Bonggeun Choi, Keunha Kim, **Junho Han**, Youngjoong Ko<br>
 ## Education
 
 **Combined M.S.–Ph.D. Student**, Sungkyunkwan University (2025 – Present)<br>
-**Bachelor's Degree, Double Major in Statistics and Computer Science and Engineering**, Sungkyunkwan University (2019 – 2025)
+**Bachelor's Degree, Double Major in Statistics & Computer Science and Engineering**, Sungkyunkwan University (2019 – 2025)
 
 ## Projects
 
