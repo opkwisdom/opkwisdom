@@ -1,18 +1,34 @@
-### Hi there 👋
+# Junho Han
 
-<!--
-**opkwisdom/opkwisdom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a combined M.S.–Ph.D. student at NLPLAB, Sungkyunkwan University.
+I work on information retrieval and retrieval-augmented generation (RAG).
+My recent work studies which documents actually help an LLM generate a correct answer.
 
-Here are some ideas to get you started:
+[Website](https://opkwisdom.github.io) · [LinkedIn](https://www.linkedin.com/in/junho-han) · [Email](mailto:hjunho2357@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=opkwisdom&layout=compact"><br><br>
-<img src="https://github-readme-stats.vercel.app/api?username=opkwisdom&show_icons=true">
+## Publications
+
+**MAGE: Utility-Aware Re-ranking via Marginal Gain Estimator**<br>
+**Junho Han**, Minjun Choi, Keunha Kim, Youngjoong Ko<br>
+*WSDM 2027 Findings* · [Code](https://github.com/opkwisdom/MAGE) · [Model](https://huggingface.co/Junhohan/MAGE-Llama-3-8B)
+
+**ConvX: A Lightweight Converter to Bridge Indexed Dense Representations and Large Language Models for Retrieval-Augmented Generation**<br>
+Bonggeun Choi, Keunha Kim, **Junho Han**, Youngjoong Ko<br>
+*Findings of ACL 2026* · [Paper](https://aclanthology.org/2026.findings-acl.1823/) · [Code](https://github.com/opkwisdom/ConvX)
+
+**Korean Paper Based Retrieval Augmented Generation Dataset**<br>
+**Junho Han**, Minjun Choi, Keunha Kim, Youngjoong Ko<br>
+*Journal of KIISE, 2026* · [Paper](https://jok.kiise.or.kr/digital-library/106052) · [Code](https://github.com/opkwisdom/rag-dataset)
+
+## Experience
+
+**Research Intern, KGR Team**, NAVER (Jul 2026 – Oct 2026)
+
+## Education
+
+**Combined M.S.–Ph.D. Student**, Sungkyunkwan University (2025 – Present)<br>
+**Bachelor's Degree**, Sungkyunkwan University (2019 – 2025)
+
+## Projects
+
+**[IR-REPO](https://github.com/opkwisdom/IR-REPO)** is a framework for training and evaluating neural IR models.
